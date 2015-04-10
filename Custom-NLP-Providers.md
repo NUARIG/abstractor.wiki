@@ -1,8 +1,8 @@
-Sometimes Abstractor's native NLP capabilities will not be good enough.  So we would like to be able to outsource the job of generating suggestions against narrative text to an external NLP library.  Here are the steps necessary to make this happen:
+Abstractor has the ability to outsource the job of generating suggestions against narrative text to an external NLP provider. The communication between the custom NLP provider and Abstractor will be done over RESTful API calls.
 
-* Add new source type 'custom nlp suggestion'.
-* Add new column 'custom_nlp_provider' to abstractor_abstraction_sources.
-* Assume all communication between the custom nlp provider and abstractor will be done over HTTPS.
+Here are the steps necessary to make this happen:
+
+* Run the rake task abstractor:custom_nlp_provider in the host application.  This task will create a 
 * Add a new rake task to setup a yml configuration per environment in the host application at config/abstractor/custom_nlp_providers.yml.  The yml file will contain an endpoint for each configured provider like so:
 ```
 custom_nlp_provider_name:
