@@ -1,4 +1,4 @@
-Sometimes Abstractor's native NLP capabilities will not be good enough.  So we would like to be able to outsource the job of generating suggestions against narrative text to an external NLP library.  Here are the steps to make this happen
+Sometimes Abstractor's native NLP capabilities will not be good enough.  So we would like to be able to outsource the job of generating suggestions against narrative text to an external NLP library.  Here are the steps necessary to make this happen:
 
 * Add new source type 'custom nlp suggestion'.
 * Add new column 'custom_nlp_provider' to abstractor_abstraction_sources.
