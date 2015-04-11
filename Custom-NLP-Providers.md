@@ -2,7 +2,7 @@ Abstractor has the ability to outsource the generation of suggestions against na
 
 Here are the steps necessary to make this happen:
 
-* Run the rake task abstractor:custom_nlp_provider in the host application.  This will create YAML configuration per environment in the host application at config/abstractor/custom_nlp_providers.yml.  The YAML file should contain an endpoint for each configured custom NLP provider:
+* Run the rake task abstractor:custom_nlp_provider in the host application.  This will create a YAML configuration  in the host application at config/abstractor/custom_nlp_providers.yml.  The YAML file should contain an endpoint for each configured custom NLP provider:
 ```
 custom_nlp_provider_name:
   suggestion_endpoint:
