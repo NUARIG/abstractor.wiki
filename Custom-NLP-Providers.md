@@ -1,4 +1,4 @@
-Abstractor has the ability to outsource the job of generating suggestions against narrative text to an external NLP provider. The communication between the custom NLP provider and Abstractor is done over REST API calls.
+Abstractor has the ability to outsource the generation suggestions against narrative text to an external NLP provider. The communication between the custom NLP provider and Abstractor is done over REST API calls.
 
 Here are the steps necessary to make this happen:
 
