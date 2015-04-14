@@ -10,7 +10,7 @@ Abstractor uses a Subject-Predicate-Object (SPO) or Entity-Attribute-Value (EAV)
 **Object/Value:** the object/value is the fulfillment of the property in the thing being described.
 For example, **glioblastoma** for the **histology diagnosis** of a **pathology report**; **complete response** for the **tumor response criteria** of a **radiology exam report**.
 
-Abstractor stores predicates/attributes in the AbstractorAbstractionSchema model.  Each AbstractorAbstractionSchema has an object type
+Abstractor stores predicates/attributes in the AbstractorAbstractionSchema model.  Each AbstractorAbstractionSchema has an object type that determines how the data point will be represented in the user interface:
 
 * list:
 * number:
