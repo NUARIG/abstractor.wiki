@@ -8,3 +8,9 @@ Abstractor stores predicates/attributes in the AbstractorAbstractionSchema model
 * **date**: a datepicker input type.
 * **dynamic list**: an autocompleting list of possible values determined at run type by delegation to a configured instance method on the subject.
 * **text**: a textarea input.
+
+Each entry in AbstractorAbstractionSchema has a formal predicate, display name and preferred name.
+
+* predicate: should not contain spaces, as it will be used to represent the attribute in pivoted SQL statements.
+* display name: should be the optimal way to communicate the meaning of the attribute.
+* preferred name: should be the most common way for which the property is mentioned in textual content.
