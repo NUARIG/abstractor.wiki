@@ -11,4 +11,3 @@ Abstractor uses a Subject-Predicate-Object (SPO) or Entity-Attribute-Value (EAV)
 For example, **glioblastoma** for the **histology diagnosis** of a **pathology report**; **complete response** for the **tumor response criteria** of a **radiology exam report**.
 
 The configuration of Abstractor normally begins with the setup of a predicate/attribute in the [[AbstractorAbstractionSchema|Abstraction Schema]] model.
-[[Link Text|WikiLink]]
