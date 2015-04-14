@@ -1,4 +1,5 @@
 Abstractor is a Rails engine gem for deriving discrete data points from narrative text via natural language processing. The gem includes a user interface to present the abstracted data points for confirmation/revision by a curator.
+
 Abstractor uses a Subject-Predicate-Object (SPO) or Entity-Attribute-Value (EAV) data model to represent the data points extracted from documents.  Like other EAV or SPO data models, Abstractor allows for the storage of statements about resources.  In Abstractor, the subject can be anything but is most often a narrative document
 
 
