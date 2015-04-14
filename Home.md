@@ -12,8 +12,8 @@ For example, **glioblastoma** for the **histology diagnosis** of a **pathology r
 
 Abstractor stores predicates/attributes in the AbstractorAbstractionSchema model.  Each AbstractorAbstractionSchema has an object type that determines how the data point will be represented in the user interface:
 
-* list:
-* number:
+* list: an autocompleting list of possible values.
+* number: a HTML 5 number type input.
 * boolean:
 * string:
 * radio button list:
