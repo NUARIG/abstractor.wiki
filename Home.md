@@ -5,7 +5,7 @@ Abstractor uses a Subject-Predicate-Object (SPO) or Entity-Attribute-Value (EAV)
 
 **Subject/Entity:** the subject/entity is the thing being described. The subject/entity can be anything but in Abstractor is most often a clinical narrative document.  For example, a **pathology report** or **radiology exam report**.  The host application containing the Abstractor gem is expected to represent the subject/entity as a Rails model that exposes textual, narrative content as an instance method.
 
-**Predicate/Attribute:** the predicate/attribute is the property of the thing being described.  The predicate/attribute can be any trait or aspect of the subject/entity and expresses a relationship between the subject/entity and the object/value.  In Abstractor this is most often a clinical observation or finding. For example, **histology diagnosis** in a pathology report or **tumor response criteria** in a radiology exam report.
+**Predicate/Attribute:** the predicate/attribute is the property of the thing being described.  The predicate/attribute can be any trait or aspect of the subject/entity and expresses a relationship between the subject/entity and the object/value.  In Abstractor this is most often a clinical observation or finding. For example, **histology diagnosis** in a **pathology report** or **tumor response criteria** in a **radiology exam report**.
 
 **Object/Value:** the object/value is the fulfillment of the property in the thing being described.
 For example, **glioblastoma** for the **histology diagnosis** of a **pathology report**; **complete response** for the **tumor response criteria** of a **radiology exam report**.
