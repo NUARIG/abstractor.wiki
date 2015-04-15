@@ -6,7 +6,7 @@ Abstractor stores predicates/attributes in the AbstractorAbstractionSchema model
 * **string**: a regular HTML text input type.
 * **radio button list**: a radio button list of possible values (intended for small lists).
 * **date**: a datepicker input type.
-* **dynamic list**: an autocompleting list of possible values determined at run type by delegation to a configured instance method on the subject.
+* **dynamic list**: an autocompleting list of possible values determined dynamically by delegation to a configured instance method on the subject entity/subject.
 * **text**: a textarea input.
 
 Each entry in AbstractorAbstractionSchema has a formal predicate, display name and preferred name.
