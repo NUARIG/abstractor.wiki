@@ -3,7 +3,7 @@ Abstractor is a Rails engine gem for deriving discrete data points from narrativ
 
 Abstractor uses a Subject-Predicate-Object (SPO) or Entity-Attribute-Value (EAV) data model to represent data points abstracted from documents.  Like other EAV or SPO data models, Abstractor supports the recording of arbitrarily many statements about a subject/entity.
 
-**Subject/Entity:** the subject/entity is the thing being described. In Abstractor the subject/entity   Abstractor is most often a clinical narrative document.  For example, a **pathology report** or **radiology exam report**.  The host application containing the Abstractor gem is expected to represent the subject/entity as a Rails model that exposes textual, narrative content as an instance method.
+**Subject/Entity:** the subject/entity is the thing being described. In Abstractor, the subject/entity is most often a clinical narrative document.  For example, a **pathology report** or **radiology exam report**.  The host application containing the Abstractor gem is expected to represent the subject/entity as a Rails model that exposes textual, narrative content as an instance method.
 
 **Predicate/Attribute:** the predicate/attribute is the property of the thing being described.  The predicate/attribute can be any trait or aspect of the subject/entity and expresses a relationship between the subject/entity and the object/value.  In Abstractor this is most often a clinical observation or finding. For example, **histology diagnosis** in a **pathology report** or **tumor response criteria** in a **radiology exam report**.
 
