@@ -1,4 +1,4 @@
-Abstractor stores predicates/attributes in the AbstractorAbstractionSchema model.  Each AbstractorAbstractionSchema has an object type that determines how the data point will be represented in the user interface:
+Abstractor stores predicates/attributes in the AbstractionSchema model.  Each AbstractorAbstractionSchema has an object type that determines how the data point will be represented in the user interface:
 
 * **list**: an autocompleting list of possible values (intended for larger lists).
 * **number**: a HTML 5 number type input.
